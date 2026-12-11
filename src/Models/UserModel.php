@@ -131,7 +131,7 @@ class UserModel extends ModelFoundation
      */
     public function lockoutUser($username)
     {
-        return $this->client->post('/lockouts' . $username);
+        return $this->client->post('lockouts/' . $username);
     }
 
     /**
@@ -140,7 +140,7 @@ class UserModel extends ModelFoundation
      */
     public function unlockUser($username)
     {
-        return $this->client->delete('/lockouts' . $username);
+        return $this->client->delete('lockouts/' . $username);
     }
 
     /**
